@@ -29,11 +29,11 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@types/pdfkit": "^0.17.7",
     "@types/yauzl": "^3.4.0",
     "@urkundenwerk/render": "workspace:*",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "pdfkit": "^0.21.0",
     "tsx": "^4.23.15",
     "vitest": "catalog:"
